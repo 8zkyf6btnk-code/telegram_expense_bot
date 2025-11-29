@@ -1,0 +1,6 @@
+python-telegram-bot==21.8
+requests
+python-dotenv
+beautifulsoup4
+pytz
+matplotlib
